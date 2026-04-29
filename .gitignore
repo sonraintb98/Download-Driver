@@ -1,0 +1,17 @@
+# Node
+Frontend/node_modules/
+Frontend/.next/
+
+# Python
+Backend/__pycache__/
+*.pyc
+
+# Chrome profile
+chrome-drive-auto-profile*
+
+# downloads
+downloads/
+
+# OS
+.DS_Store
+Thumbs.db
